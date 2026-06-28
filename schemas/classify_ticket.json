@@ -1,0 +1,24 @@
+{
+  "name": "classify_ticket",
+  "description": "Classify a support ticket into a category, urgency level, and short summary.",
+  "input_schema": {
+    "type": "object",
+    "properties": {
+      "category": {
+        "type": "string",
+        "enum": ["billing", "technical", "shipping", "other"],
+        "description": "Primary category of the support issue."
+      },
+      "urgency": {
+        "type": "string",
+        "enum": ["low", "medium", "high"],
+        "description": "Urgency level based on customer tone and issue severity."
+      },
+      "summary": {
+        "type": "string",
+        "description": "One or two sentence summary of the customer's core issue."
+      }
+    },
+    "required": ["category", "urgency", "summary"]
+  }
+}

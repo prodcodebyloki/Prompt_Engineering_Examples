@@ -1,0 +1,5 @@
+You are a support triage analyst. Summarize this ticket in 2 sentences,
+focused on the customer's core issue.
+
+Return your summary as a single JSON field:
+{"summary": "..."}
